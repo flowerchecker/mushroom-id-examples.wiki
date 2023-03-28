@@ -22,7 +22,7 @@ As an alternative, you can send your data with Content-Type `multipart/form-data
 For authentication you need a personal `api_key` ([request one here](https://admin.mlapi.ai/signup)).
 
 The easiest way how to authenticate is to include `Api-Key` header with your `api_key`. 
-For more authentication methods see [Authentication](https://github.com/flowerchecker/Insect-id-API/wiki/Authentication).
+For more authentication methods see [Authentication](https://github.com/flowerchecker/Mushroom-id-API/wiki/Authentication).
 
 ## API endpoints
 * [**Request identification 🍄**](https://github.com/flowerchecker/Mushroom-id-API/wiki/Request-identification)
@@ -35,7 +35,7 @@ For more authentication methods see [Authentication](https://github.com/flowerch
 The result is in JSON format. See an example [here](MISSING).
 
 ## Usage examples
-You can see an example of request in [Python](https://github.com/flowerchecker/Insect-id-API/tree/main/python).
+You can see an example of request in [Python](MISSING).
 
 ## Online support
 If you need help, contact us at [support@mlapi.ai](mailto:support@mlapi.ai).
