@@ -4,13 +4,13 @@ To get specific information, include strings listed below in the list of `detail
 If you want to get, for example, *common names*, *rank* and *URL* of the suggested muhsroom, this should be in your request: `"details": ["common_names", "url", "rank"]`.
 
 **Mushroom ID API provides the following details:**
-* [common names](https://github.com/flowerchecker/Mushroom-id-API/wiki/Details/#common-names)
-* [taxonomy](https://github.com/flowerchecker/Mushroom-id-API/wiki/Details/#taxonomy)
+* [Common names](https://github.com/flowerchecker/Mushroom-id-API/wiki/Details/#common-names)
+* [Taxonomy](https://github.com/flowerchecker/Mushroom-id-API/wiki/Details/#taxonomy)
 * [URL](https://github.com/flowerchecker/Mushroom-id-API/wiki/Details/#url) 
-* [rank](https://github.com/flowerchecker/Mushroom-id-API/wiki/Details/#rank)
+* [Rank](https://github.com/flowerchecker/Mushroom-id-API/wiki/Details/#rank)
 * [Edibility](https://github.com/flowerchecker/Mushroom-id-API/wiki/Details/#edibility)
 * [Psychoactivity](https://github.com/flowerchecker/Mushroom-id-API/wiki/Details/#psychoactivity)
-* [Characteristic](https://github.com/flowerchecker/Mushroom-id-API/wiki/Details/#characteristic)
+* [Characteristics](https://github.com/flowerchecker/Mushroom-id-API/wiki/Details/#characteristics)
 * [Look-alikes](https://github.com/flowerchecker/Mushroom-id-API/wiki/Details/#look-alikes)
 * [GBIF species ID](https://github.com/flowerchecker/Mushroom-id-API/wiki/Details/#gbif-species-id) 
 
@@ -90,7 +90,7 @@ Output example:
 ```JSON
 "psychoactive": "true"
 ```
-## Characteristic
+## Characteristics
 `"details": ["characteristic"]`
 
 The response contains a list of strings with the characteristics of the suggested mushroom species.
