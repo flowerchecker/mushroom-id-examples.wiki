@@ -6,7 +6,7 @@ If you want to get, for example, *common names*, *rank* and *URL* of the suggest
 **Mushroom ID API provides the following details:**
 * [common names](https://github.com/flowerchecker/Mushroom-id-API/wiki/Details/#common-names)
 * [taxonomy](https://github.com/flowerchecker/Mushroom-id-API/wiki/Details/#taxonomy)
-* [URL](https://github.com/flowerchecker/Muhsroom-id-API/wiki/Details/#url) 
+* [URL](https://github.com/flowerchecker/Mushroom-id-API/wiki/Details/#url) 
 * [rank](https://github.com/flowerchecker/Mushroom-id-API/wiki/Details/#rank)
 * [Edibility](https://github.com/flowerchecker/Mushroom-id-API/wiki/Details/#edibility)
 * [Psychoactivity](https://github.com/flowerchecker/Mushroom-id-API/wiki/Details/#psychoactivity)
