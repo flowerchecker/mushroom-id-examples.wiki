@@ -6,7 +6,7 @@
 
 ---
 
-[**Request identification**](https://github.com/flowerchecker/Mu-id-API/wiki/Request-identification) 🍄
+[**Request identification**](https://github.com/flowerchecker/Mushroom-id-API/wiki/Request-identification) 🍄
 
 - [Details](https://github.com/flowerchecker/Mushroom-id-API/wiki/Details)
 - [Response example](https://github.com/flowerchecker/Mushroom-id-API/blob/main/response_create_identification.json)
