@@ -32,7 +32,7 @@ For more authentication methods see [Authentication](https://github.com/flowerch
 * [**Delete identification 🗑️**](https://github.com/flowerchecker/Mushroom-id-API/wiki/Delete-identification)
 
 ## API response example
-The result is in JSON format. See an example [here](MISSING).
+The result is in JSON format. See an example [here](https://github.com/flowerchecker/Mushroom-id-API/blob/main/response%20example.json).
 
 ## Usage examples
 You can see an example of request in [Python](MISSING).
