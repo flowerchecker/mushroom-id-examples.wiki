@@ -1,7 +1,7 @@
 There is a list of additional information about mushrooms you can get in response of the [`/identification`](https://github.com/flowerchecker/Mushroom-id-API/wiki/Request-identification) or [`/identification/<access_token>`](https://github.com/flowerchecker/Mushroom-id-API/wiki/Retrieve-identification) request.
 To get specific information, include strings listed below in the list of `details` parameter.
 
-If you want to get, for example, *common names*, *rank* and *URL* of the suggested mushroom, this should be in your request included in GET parameters: `...?details=common_names, rank,url`.
+If you want to get, for example, *common names*, *rank* and *URL* of the suggested mushroom, this should be in your request included in GET parameters: `...?details=common_names,rank,url`.
 
 The default language is English, if you want details in different languages include the `language` parameter in the optional GET parameters in your request. Available details in the different languages are the following: _common names_, _url_, and _url_ for look alike species. 
 
