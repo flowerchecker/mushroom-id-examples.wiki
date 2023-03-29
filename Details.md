@@ -1,7 +1,9 @@
 There is a list of additional information about mushrooms you can get in response of the [`/identification`](https://github.com/flowerchecker/Mushroom-id-API/wiki/Request-identification) or [`/identification/<access_token>`](https://github.com/flowerchecker/Mushroom-id-API/wiki/Retrieve-identification) request.
 To get specific information, include strings listed below in the list of `details` parameter.
 
-If you want to get, for example, *common names*, *rank* and *URL* of the suggested muhsroom, this should be in your request: `"details": ["common_names", "url", "rank"]`.
+If you want to get, for example, *common names*, *rank* and *URL* of the suggested mushroom, this should be in your request included in GET parameters: `...?details=common_names, rank,url`.
+
+The default language is English, if you want details in different languages include the `language` parameter in the optional GET parameters in your request. Available details in the different languages are the following: _common names_, _url_, and _url_ for look alike species. 
 
 **Mushroom ID API provides the following details:**
 * [Common names](https://github.com/flowerchecker/Mushroom-id-API/wiki/Details/#common-names)
@@ -15,17 +17,24 @@ If you want to get, for example, *common names*, *rank* and *URL* of the suggest
 * [GBIF species ID](https://github.com/flowerchecker/Mushroom-id-API/wiki/Details/#gbif-species-id) 
 
 ## Common names
-`"details": ["common_names"]`
+`...?details=common_names`
 
 The response contains a list of strings with common names of the mushroom.
 
 Output example:
 ```JSON
-"common_names": ["Fly agaric"]
+"common_names": {
+    "en": [
+        "Fly agaric"
+    ]
+    "de": [
+        "Fliegenpilz"
+    ]
+},
 ```
 
 ## Taxonomy
-`"details": ["taxonomy"]`
+`...?details=taxonomy`
 
 The response contains a list of strings with the scientific taxonomy.
 
@@ -40,16 +49,20 @@ Output example:
 }
 ```
 ## URL
-`"details": ["url"]`
+`...?details=url`
 
 The response contains a string with the link to the page with the insect profile (usually Wikipedia).
 
 Output example:
 ```JSON
-"url": "https://en.wikipedia.org/wiki/Amanita_muscaria"
+"url": {
+    "en": "https://en.wikipedia.org/wiki/Amanita_muscaria",
+    "de": "https://de.wikipedia.org/wiki/Fliegenpilz",
+    "global": "https://www.gbif.org/species/8168319"
+},
 ```
 ## Rank
-`"details": ["rank"]`
+`...?details=rank`
 
 The response contains a string with the taxonomic rank of the suggested class.
 
@@ -60,7 +73,7 @@ Output example:
 ## Edibility
 *⚠️ We do not guarantee data correctness and are not responsible for any damage or injury caused by the interpretation of the provided information.*
 
-`"details": ["edibility"]`
+`...?details=edibility`
 
 The response contains a string with a piece of information on the edibility of suggested mushroom species. 
 
@@ -82,7 +95,7 @@ Possible values and their description:
 ## Psychoactivity
 *⚠️ We do not guarantee data correctness and are not responsible for any damage or injury caused by the interpretation of the provided information.*
 
-`"details": ["psychoactive"]`
+`...?details=psychoactive`
 
 The response contains a string with a piece of information on the psychoactivity of suggested mushroom species in boolean.
 
@@ -91,7 +104,7 @@ Output example:
 "psychoactive": "true"
 ```
 ## Characteristics
-`"details": ["characteristic"]`
+`...?details=characteristic`
 
 The response contains a list of strings with the characteristics of the suggested mushroom species.
 
@@ -105,28 +118,37 @@ Output example:
 ```
 
 ## Look-alikes
-`"details": ["look_alike"]`
+`...?details=look_alike`
 
-The response contains a JSON structure with a list of mushrooms that are frequently confused with the suggested species.
+The response contains a JSON structure with a list of mushrooms that are frequently confused with the suggested species including localized url and entitidy_id.
 
 
 Output example:
 ```JSON
 "look_alike": [
-   {
-       "id": "gbif:8338709",
-       "url": "https://en.wikipedia.org/wiki/Amanita_parcivolvata",
-       "name": "'Amanita parcivolvata"
-   },
-   {
-       "id": "gbif:5240269",
-       "url": "https://en.wikipedia.org/wiki/Amanita_caesarea",
-       "name": "Amanita caesarea"
-   },
+    {
+        "url": {
+            "en": "https://en.wikipedia.org/wiki/Amanita_parcivolvata",
+            "de": "https://en.wikipedia.org/wiki/Amanita_parcivolvata",
+            "global": "https://www.gbif.org/species/8338709"
+        },
+        "entity_id": "gbif:8338709",
+        "name": "Amanita parcivolvata"
+    },
+    {
+        "url": {
+            "en": "https://en.wikipedia.org/wiki/Amanita_caesarea",
+            "de": "https://de.wikipedia.org/wiki/Kaiserling",
+            "global": "https://www.gbif.org/species/5240269"
+        },
+        "entity_id": "gbif:5240269",
+        "name": "Amanita caesarea"
+    },
 ],
 ```
+
 ## GBIF species ID
-`"details": ["gbif_id"]`
+`...?details=gbif_id`
 
 The response contains a string with the id number from [GBIF](https://www.gbif.org/). 
 
