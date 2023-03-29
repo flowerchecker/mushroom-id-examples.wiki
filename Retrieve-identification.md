@@ -34,4 +34,4 @@ The result in the JSON format represents the identification object with the foll
 - `created` - datetime
 - `completed` - datetime
 
-See the **[JSON response example](MISSING).**
+See the **[JSON response example](https://github.com/flowerchecker/Mushroom-id-API/blob/main/response%20example.json).**
