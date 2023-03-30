@@ -1,7 +1,7 @@
 # Mushroom ID API v1 Documentation
 *⚠️ This service is in beta version and may undergo changes which may not be compatible with the current version.*
 
-[Mushoom ID](https://web.plant.id/mushroom-id/) is a mushroom identification service based on machine learning. Once you [obtain the API key](https://admin.mlapi.ai/signup), you can try our [example code](MISSING) to speed up the development of your implementation.
+[Mushoom ID](https://web.plant.id/mushroom-id/) is a mushroom identification service based on machine learning. Once you [obtain the API key](https://admin.mlapi.ai/signup), you can try our [example code](https://github.com/flowerchecker/Mushroom-id-API/tree/main/python) to speed up the development of your implementation.
 
 ## API description
 Mushroom ID provides JSON REST API. 
@@ -35,7 +35,7 @@ For more authentication methods see [Authentication](https://github.com/flowerch
 The result is in JSON format. See an example [here](https://github.com/flowerchecker/Mushroom-id-API/blob/main/response_create_identification.json).
 
 ## Usage examples
-You can see an example of request in [Python](MISSING).
+You can see an example of request in [Python](https://github.com/flowerchecker/Mushroom-id-API/tree/main/python).
 
 ## Online support
 If you need help, contact us at [support@mlapi.ai](mailto:support@mlapi.ai).
