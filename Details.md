@@ -117,6 +117,8 @@ Output example:
 }
 ```
 
+Possible values are the following: `hymenium attachment`, `hymenium type`, `mushroom cap shape`, `mushroom ecological type`, `spore print_color`, `stipe character`.
+
 ## Look-alikes
 `...?details=look_alike`
 
