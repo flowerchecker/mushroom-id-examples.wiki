@@ -9,7 +9,7 @@
 [**Request identification**](https://github.com/flowerchecker/Mushroom-id-API/wiki/Request-identification) 🍄
 
 - [Details](https://github.com/flowerchecker/Mushroom-id-API/wiki/Details)
-- [Response example](https://github.com/flowerchecker/Mushroom-id-API/blob/main/response%20example.json)
+- [Response example](https://github.com/flowerchecker/Mushroom-id-API/blob/main/response_create_identification.json)
 
 [**Retrieve identification**](https://github.com/flowerchecker/Mushroom-id-API/wiki/Retrieve-identification) 🔁
 
