@@ -112,12 +112,12 @@ Output example:
 ```JSON
 "characteristic": {
       "hymenium type": "lamella",
-      "spore print_color": "white",
+      "spore print color": "white",
       "mushroom cap shape": "flat mushroom cap or convex mushroom cap",
 }
 ```
 
-Possible values are the following: `hymenium attachment`, `hymenium type`, `mushroom cap shape`, `mushroom ecological type`, `spore print_color`, `stipe character`.
+Possible values are the following: `hymenium attachment`, `hymenium type`, `mushroom cap shape`, `mushroom ecological type`, `spore print color`, `stipe character`.
 
 ## Look-alikes
 `...?details=look_alike`
