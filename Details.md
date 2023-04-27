@@ -156,6 +156,6 @@ The response contains a string with the id number from [GBIF](https://www.gbif.o
 
 Output example:
 ```JSON
-"gbif_id": "8168319"
+"gbif_id": 8168319
 ```
 
